@@ -1,4 +1,4 @@
-<a href="https://gaudet.se"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/hero-dark.svg"><img src="cards/hero-light.svg" alt="André Gaudet, automation developer. Built once. Runs forever. If a task happens twice, I build the thing that does it." width="100%"></picture></a>
+
 
 <p>
 <a href="https://gaudet.se"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link1-dark.svg"><img src="cards/link1-light.svg" alt="gaudet.se: projects, tools and the problems they solve" width="32.8%"></picture></a>
