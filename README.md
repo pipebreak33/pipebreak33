@@ -9,7 +9,7 @@
 <p>
 <a href="https://get.gaudet.se"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/terminal-dark.svg"><img src="cards/terminal-light.svg" alt="A terminal running irm get.gaudet.se | iex and showing the script menu" width="65.8%"></picture></a>
 <!-- latest -->
-<a href="https://blog.gaudet.se/when-wusa-fails/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/latest-dark.svg"><img src="cards/latest-light.svg" alt="Latest post on blog.gaudet.se" width="32.9%"></picture></a>
+<a href="https://blog.gaudet.se/the-server-that-was-patched/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/latest-dark.svg"><img src="cards/latest-light.svg" alt="Latest post on blog.gaudet.se" width="32.9%"></picture></a>
 </p>
 
 <br>
